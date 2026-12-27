@@ -6,6 +6,14 @@ Computer engineering senior at Fort Lewis College, graduating May 2027. I start 
 
 [Website](https://janga786.github.io) · [LinkedIn](https://www.linkedin.com/in/jangarabliss/) · [jangarabliss@gmail.com](mailto:jangarabliss@gmail.com)
 
+<p align="center">
+<a href="https://github.com/Janga786/rebot-crack-vision"><img src="images/arm.jpg" width="32%" alt="A robot arm's wrist camera above a gray plate with a crack-shaped groove"></a>
+<a href="https://github.com/Janga786/k1_checkout_validator"><img src="images/k1.jpg" width="32%" alt="A small humanoid robot facing a volleyball in a hallway"></a>
+<a href="https://github.com/Janga786/hexapod-cpg"><img src="images/hexapod.jpg" width="32%" alt="A six-legged robot on sand"></a>
+</p>
+
+*The arm over its test plate, the Booster K1 humanoid, and our six-legged robot at Great Sand Dunes (photo courtesy of Fort Lewis College).*
+
 ## Five projects
 
 **[Robot arm that finds a crack and traces it](https://github.com/Janga786/rebot-crack-vision)**<br>
