@@ -2,7 +2,7 @@
 
 I build software that helps machines see, decide and move.
 
-Computer engineering senior at Fort Lewis College, graduating May 2027. I start an MSE in Robotics at Penn in Fall 2027. **Looking for a Summer 2027 internship in robotics software, perception or machine learning. Available May 6 to August 2027.** U.S. citizen.
+Computer engineering senior at Fort Lewis College, graduating May 2027. I start an MSE in Robotics at Penn in Fall 2027. **Looking for a Summer 2027 internship in robotics software, perception or machine learning. Available mid-May to mid-August 2027.** U.S. citizen.
 
 [Website](https://janga786.github.io) · [LinkedIn](https://www.linkedin.com/in/jangarabliss/) · [jangarabliss@gmail.com](mailto:jangarabliss@gmail.com)
 
@@ -38,7 +38,7 @@ One loop on an Arduino Mega drives 18 servos, holds a compass heading, and backs
 - **Senior design, robot arm**, Fort Lewis College, September 2026 to present
 - **Research assistant, humanoid robot**, Fort Lewis College, May to August 2026, full-time: the benchmark, the relay and the walk to a cart
 - **Team lead, Colorado Robotics Challenge**, October 2025 to April 2026: the six-legged robot
-- **Research assistant, computer vision and robotics**, Fort Lewis College, May to September 2025: got two Rethink robot arms running again; a solar-panel hotspot detector I trained on synthetic images took 2nd place at the college's Physics & Engineering Symposium
+- **Research assistant, computer vision and robotics**, Fort Lewis College, May to August 2025: got two Rethink robot arms running again; a solar-panel hotspot detector I trained on synthetic images took 2nd place at the college's Physics & Engineering Symposium
 - **Research assistant, AI and data**, Fort Lewis College, August 2024 to October 2025, part-time: a music-library database for the college radio station
 
 **Languages and tools:** Python (NumPy, PyTorch, OpenCV), C++, C, Verilog, Linux, Git, Docker, ROS 2, CAN bus
